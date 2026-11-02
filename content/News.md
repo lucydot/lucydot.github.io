@@ -10,6 +10,10 @@ categories = []
 
 <b>2026</b></br>
 
+<b> 2nd November </b>
+
+I'm in New York for ten days to attend the [Recurse Center](https://www.recurse.com/). I'm excited to join and learn from what looks like an interesting, friendly and knowledgable community of software lovers... I'll be doing a half-batch, which is six weeks, working on the Singing Materials project, and hopefully also broadening my understanding of machine learning and data science. 
+
 <b> 2nd October </b>
 
 Wrapping up an excellent week at [CHASAM](https://chasam.materialsmodeling.org/) (chalmers school on atomistic modelling). It’s covered a lot of ground: [Neuroevolution Potentials](https://gpumd.org/potentials/nep.html), path integral molecular dynamics, sampling, disorder, and predicting experimental signatures. My lecture highlighted how, despite all the recent progress, perturbative expansions of the potential energy surface (phonons!) can still be useful. Thank you to the organisers for inviting me to be part of a great school.
