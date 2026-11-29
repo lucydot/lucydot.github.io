@@ -10,6 +10,10 @@ categories = []
 
 <b>2026</b></br>
 
+<b> 21st November </b>
+
+Today we have been running a sonification exhibition and workshop at [Boundaries Festival](https://www.boundariesfest.com/) which celebrates "international experimental music and art". In the workshop we introduced our approach combining sonification with the deep listening practice of [Pauline Oliveros](https://en.wikipedia.org/wiki/Pauline_Oliveros) (hopefully we will write this work up soon). As part of the exhibition I shared my new [Singing Materials](https://singingmaterials.xyz) website; it's come a long way since we've been working on it at the Recurse Centre.  
+
 <b> 2nd November </b>
 
 I'm in New York for ten days to attend the [Recurse Center](https://www.recurse.com/). I'm excited to join and learn from what looks like an interesting, friendly and knowledgable community of software lovers... I'll be doing a half-batch, which is six weeks, working on the Singing Materials project, and hopefully also broadening my understanding of machine learning and data science. 
