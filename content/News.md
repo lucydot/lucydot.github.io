@@ -10,6 +10,10 @@ categories = []
 
 <b>2026</b></br>
 
+<b> 16th December </b>
+
+Last week I finished my batch at the Recurse Centre. It is customary to write a Return Statement (geddit?) at the end of batch - you can find mine [here](https://lucydot.github.io/return_statement/). It features the pope! Next month I'm joining [CuspAI](https://cusp.ai/) as a Member of Technical Staff. I'll be working on materials simulation, semiconductor physics and machine learning. I'm excited for a new chapter, I'm excited to be joining such a top team of scientists. Wish me luck, please!
+
 <b> 21st November </b>
 
 Today we have been running a sonification exhibition and workshop at [Boundaries Festival](https://www.boundariesfest.com/) which celebrates "international experimental music and art". In the workshop we introduced our approach combining sonification with the deep listening practice of [Pauline Oliveros](https://en.wikipedia.org/wiki/Pauline_Oliveros) (hopefully we will write this work up soon). As part of the exhibition I shared my new [Singing Materials](https://singingmaterials.xyz) website; it's come a long way since we've been working on it at the Recurse Centre.  
