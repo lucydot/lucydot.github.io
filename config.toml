@@ -16,3 +16,24 @@ googleAnalytics = "UA-125953365-1"
   [markup.goldmark]
     [markup.goldmark.renderer]
       unsafe = true
+
+# ---- Blog feeds -------------------------------------------------------
+# Every section already gets an RSS 2.0 feed at <section>/index.xml.
+# This adds an Atom feed alongside it at <section>/atom.xml.
+[mediaTypes]
+  [mediaTypes."application/atom+xml"]
+    suffixes = ["xml"]
+
+[outputFormats]
+  [outputFormats.Atom]
+    mediaType = "application/atom+xml"
+    baseName = "atom"
+    isPlainText = false
+    rel = "alternate"
+
+[outputs]
+  home = ["HTML", "RSS"]
+  section = ["HTML", "RSS", "Atom"]
+
+[services.rss]
+  limit = 20

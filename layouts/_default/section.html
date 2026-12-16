@@ -1,0 +1,19 @@
+{{ partial "top.html" . }}
+<h1>{{ .Title }}</h1>
+<p class="feed-links">
+    Subscribe:
+    {{ with .OutputFormats.Get "atom" }}<a href="{{ .Permalink }}">Atom</a>{{ end }}
+    {{ with .OutputFormats.Get "rss" }}| <a href="{{ .Permalink }}">RSS</a>{{ end }}
+</p>
+{{ .Content }}
+{{ $paginator := .Paginate .Pages.ByPublishDate.Reverse }}
+<div class="articles-list">
+    {{ range $paginator.Pages }}
+    <article>
+        <h3><a href="{{ .Permalink }}">{{ .Title }}</a> - {{ dateFormat "02-01-2006" .Date }}</h3>
+        {{ .Summary }}
+    </article>
+    {{ end }}
+</div>
+{{ template "_internal/pagination.html" . }}
+{{ partial "bottom.html" . }}

@@ -12,3 +12,8 @@
 {{ partial "highlightjs.html" }}
 <link href="https://fonts.googleapis.com/css?family=Source+Code+Pro:400,700" rel="stylesheet" type="text/css">
 <link  href="{{ .Site.BaseURL }}/css/theme.min.css" rel="stylesheet" type="text/css">
+{{/* Feed autodiscovery: lets feed readers find the blog feeds from any page */}}
+{{ with site.GetPage "/blog" }}
+{{ with .OutputFormats.Get "atom" }}<link rel="alternate" type="application/atom+xml" href="{{ .Permalink }}" title="{{ site.Title }} - Blog (Atom)">{{ end }}
+{{ with .OutputFormats.Get "rss" }}<link rel="alternate" type="application/rss+xml" href="{{ .Permalink }}" title="{{ site.Title }} - Blog (RSS)">{{ end }}
+{{ end }}
