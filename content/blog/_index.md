@@ -9,6 +9,6 @@ date = "2017-05-07T14:47:56+01:00"
 
 <style>.rc-scout { flex-shrink: 0; }</style>
 <div style="display: flex; align-items: center; gap: 1em;">
+  <script async defer src="https://www.recurse-scout.com/loader.js?t=ad1dd362a143dbf8c748aa258dfbb720"></script>
 <span>I started this blog whilst at the Recurse Center. If you like computers and self-directed learning you should consider doing a batch</span>
-<script async defer src="https://www.recurse-scout.com/loader.js?t=ad1dd362a143dbf8c748aa258dfbb720"></script>
 </div>
