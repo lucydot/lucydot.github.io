@@ -12,6 +12,10 @@ Publication lists can also be accessed via [Google Scholar](https://scholar.goog
 
 <b>2026</b> </br>
 
+Emerging materials for optoelectronic applications </br>
+*Faraday Discussions*</br>
+General Discussions: [Computational design and modelling](https://doi.org/10.1039/d6fd90036d) | [Experimental design and synthesis](https://doi.org/10.1039/d6fd90037b) | [Advanced characterisation techniques](https://doi.org/10.1039/d6fd90034h) | [Accelerating design with data](https://doi.org/10.1039/d6fd90035f)</br>
+
 Anion Ordering and Phase Stability Govern Optical Band Gaps in BaZr(S,Se)<sub>3</sub> </br>
 *Chemistry of Materials*</br>
 Erik Fransson, Michael Xu, Prakriti Kayastha, Kevin Ye, Ida Sadeghi, Rafael Jaramillo, James M. LeBeau, Lucy Whalley, Paul Erhart</br>
@@ -21,6 +25,11 @@ Singing Materials: Initial experiments in applying sonification to phonon spectr
 *In Press at the Proceedings of the 31st International Conference on Auditory Display*</br>
 Lucy Whalley, Rose Shepherd, Jorge Boehringer, Shelly Knotts, Paul Vickers, George Caselton, Christopher Harrison, Bennett Hogg, Daniel Ratliff, Carol Davenport, Antonio Portas</br>
 [pre-print](https://arxiv.org/abs/2603.29037)
+
+The interdisciplinary landscape of sonification at ICAD: A literature review</br>
+*In Press at the Proceedings of the 31st International Conference on Auditory Display*</br>
+Jorge Boehringer, Shelly Knotts, Daniel Ratliff, Lucy Whalley, Chris Harrison, Paul Vickers</br>
+[pre-print](https://researchportal.northumbria.ac.uk/files/252860835/ICAD_2026_paper_8706.pdf). 
 
 <b>2025</b>
 
