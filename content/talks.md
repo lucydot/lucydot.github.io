@@ -11,29 +11,46 @@ type = "post"
  <big>
 <b>Upcoming</b></big></br>  
 
-<br>
-[summer school] <i> Lecture on sampling techniques and phonons </i></br>
-Chalmers Summer School in Atomistic Modelling, Gothenburg, 28th Sep - Oct 2nd 2026 
 </br>
+[organiser] <i> Rising Stars in Materials Science </i></br>
+Henry Royce Institute, 15th January 2027 </br> 
+[link](https://www.royce.ac.uk/events/rising-stars-2027/)
+
 
 </br>
-<big>
-<b>Past Seminars, Conferences, Public lectures and Outreach</b> </big></br> 
-</br> 
-
+</br>
 <b>2026</b>
-<br>
 
+</br>
+</br>
+[talk] <i> The Singing Materials Project </i></br>
+Recurse Center, New York (presented remotely), 7th November
+</br>
+
+
+</br>
+[public workshop] <i> Sonification ensemble workshop </i></br>
+Boundaries Festival of International Experimental Music and Art, Sunderland, 20th - 21st November
+</br>
+
+</br>
+[summer school] <i> Lecture on sampling techniques and phonons </i></br>
+Chalmers Summer School in Atomistic Modelling, Gothenburg, 28th Sep - Oct 2nd 
+</br>
+
+</br>
 [workshop] <i> Sonification and the Space In-Between: Bridging Scientific Inquiry and Musical
 Practice </i></br>
-International Computer Music Conference, Hamburg, 10th-16th May 2026
+International Computer Music Conference, Hamburg, 10th-16th May 
 </br>
 
+</br>
 [organiser] <i> Faraday Discussion: Emerging Materials for Optoelectronic Applications  </i></br>
-Edinburgh, 1st-3rd July 2026
+Edinburgh, 1st-3rd July 
 </br>
 [link](https://www.rsc.org/events/detail/80738/emerging-materials-for-optoelectronics-applications-faraday-discussion)
 
+</br>
 [organiser] <i> Rising Stars in Materials Science </i></br>
 Henry Royce Institute, 30th January
 </br>
